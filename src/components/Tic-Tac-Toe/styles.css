@@ -1,0 +1,76 @@
+
+
+
+
+.tic-tac-toe-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+.square{
+    border:1px solid rgb(255, 0, 0);
+    height: 100px;
+    width: 100px;
+    font-size: 40px;
+    float: left;
+    padding: 0px;
+    text-align: center;
+    margin-right:-1px;
+    margin-top:-1px;
+    cursor: pointer;
+    color: rgb(255, 0, 0);
+    background-color: rgb(0, 255, 234);
+    box-shadow: 50px 10px 22px 0px rgb(139, 138, 138);
+}
+.button{
+    width: 80px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(234, 234, 235);
+}
+.button:hover{
+    background-color: rgb(244, 250, 255);
+    color: rgb(204, 50, 50);
+}
+
+
+@media (max-width: 768px) {
+    .tic-tac-toe-container {
+        margin-top: 50px;
+    }
+
+    .square {
+        width: 80px;
+        height: 80px;
+        font-size: 30px;
+        box-shadow: 4px 4px 10px 0px rgb(150, 150, 150);
+    }
+
+    .button {
+        width: 70px;
+        height: 28px;
+        font-size: 14px;
+    }
+}
+
+/* For very small screens up to 480px (mobile phones) */
+@media (max-width: 480px) {
+    .tic-tac-toe-container {
+        margin-top: 30px;
+    }
+
+    .square {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+        box-shadow: 3px 3px 8px 0px rgb(160, 160, 160);
+    }
+
+    .button {
+        width: 60px;
+        height: 25px;
+        font-size: 12px;
+    }
+}
